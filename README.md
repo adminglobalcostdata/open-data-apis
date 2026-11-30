@@ -32,7 +32,7 @@ MCP server for AI agents: `io.github.adminglobalcostdata/france-company-data` on
 
 ## French Public Procurement Contracts DECP
 
-French public contracts (DECP) since 2000: buyers, winning suppliers, amounts, CPV codes, dates..
+French public contracts (DECP) since 2000: buyers, winning suppliers, amounts, CPV codes, dates.
 
 MCP server for AI agents: `io.github.adminglobalcostdata/france-public-procurement` on the [official MCP registry](https://registry.modelcontextprotocol.io/).
 
@@ -41,7 +41,7 @@ MCP server for AI agents: `io.github.adminglobalcostdata/france-public-procureme
 
 ## Customs Tariffs, HS Codes and Rulings
 
-Customs duties and rulings: EU TARIC, US HTS, UK, CA, AU tariffs, HS concordance, BTI, ATAR, CBP..
+Customs duties and rulings: EU TARIC, US HTS, UK, CA, AU tariffs, HS concordance, BTI, ATAR, CBP.
 
 MCP server for AI agents: `io.github.adminglobalcostdata/customs-tariffs-and-rulings` on the [official MCP registry](https://registry.modelcontextprotocol.io/).
 
@@ -73,7 +73,7 @@ MCP server for AI agents: `io.github.adminglobalcostdata/alps-mountain-outdoor` 
 
 ## Shipwrecks and World Ports
 
-Maritime data: shipwreck positions, depths and heritage records, wreck marine life, world ports..
+Maritime data: shipwreck positions, depths and heritage records, wreck marine life, world ports.
 
 MCP server for AI agents: `io.github.adminglobalcostdata/shipwrecks-and-ports` on the [official MCP registry](https://registry.modelcontextprotocol.io/).
 
@@ -86,7 +86,7 @@ MCP server for AI agents: `io.github.adminglobalcostdata/shipwrecks-and-ports` o
 
 ## Product Recalls, Drugs and Health Registries
 
-Recalls and health registries: FDA, France, Canada recalls, drug and device lists, food nutrients..
+Recalls and health registries: FDA, France, Canada recalls, drug and device lists, food nutrients.
 
 MCP server for AI agents: `io.github.adminglobalcostdata/product-safety-and-health-registries` on the [official MCP registry](https://registry.modelcontextprotocol.io/).
 
@@ -103,7 +103,7 @@ MCP server for AI agents: `io.github.adminglobalcostdata/product-safety-and-heal
 
 ## French Commune Statistics, Finances and Fuel Prices
 
-French communes: population stats, local finances, fuel prices, vehicle registrations, holidays..
+French communes: population stats, local finances, fuel prices, vehicle registrations, holidays.
 
 MCP server for AI agents: `io.github.adminglobalcostdata/france-local-statistics` on the [official MCP registry](https://registry.modelcontextprotocol.io/).
 
